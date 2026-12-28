@@ -1,0 +1,2 @@
+@media(max-width:900px){section{padding:70px 18px 10px}}
+@media(max-width:600px){h2{font-size:1.6rem}#hero{min-height:100svh}.intro{padding:0 18px 24px}.ring button,.tabs button{min-height:44px}.bar{grid-template-columns:100px 1fr 72px}}
